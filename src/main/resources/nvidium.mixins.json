@@ -1,0 +1,38 @@
+{
+  "required": true,
+  "package": "me.cortex.nvidium.mixin",
+  "plugin": "me.cortex.nvidium.mixin.NvidiumMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "iris.AdvancedShadowCullingFrustumAccessor",
+    "iris.BoxCullerAccessor",
+    "iris.BoxCullingFrustumAccessor",
+    "iris.SafeZoneCullingFrustumAccessor",
+    "iris.VulkanWorldCommandsAccessor",
+    "iris.WorldRenderPassAccessor",
+    "minecraft.FrontendCommandEncoderAccessor",
+    "minecraft.FrontendGpuDeviceAccessor",
+    "minecraft.FrontendRenderPassAccessor",
+    "minecraft.MixinCamera",
+    "minecraft.MixinFogRenderer",
+    "minecraft.MixinGlDevice",
+    "minecraft.MixinPreferredGraphicsApi",
+    "minecraft.MixinVulkanBackend",
+    "minecraft.MixinVulkanPhysicalDevice",
+    "minecraft.TextureAtlasAccessor",
+    "sodium.ChunkBuildBuffersAccessor",
+    "sodium.MixinChunkBuilderMeshingTask",
+    "sodium.MixinChunkBuildOutput",
+    "sodium.MixinChunkJobQueue",
+    "sodium.MixinOptionFlag",
+    "sodium.MixinRenderRegionManager",
+    "sodium.MixinRenderSection",
+    "sodium.MixinRenderSectionManager",
+    "sodium.MixinSodiumWorldRenderer",
+    "sodium.ShaderChunkRendererAccessor",
+    "sodium.ViewportAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
